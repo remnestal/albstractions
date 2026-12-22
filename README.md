@@ -37,4 +37,4 @@ Semantic commit messages with module scope: `feat(certkit): ...`, `fix(schedule)
 
 Requires [go-task](https://taskfile.dev). Run `task hooks:install` once per clone to enable the pre-commit gate (lint, test, fmt, tidy).
 
-See [CLAUDE.md](./CLAUDE.md) for full development conventions.
+See [AGENTS.md](./AGENTS.md) for full development conventions.
